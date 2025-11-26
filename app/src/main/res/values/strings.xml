@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Калькулятор</string>
+    <string name="hint_IkVal">Струм КЗ (кА) :</string>
+    <string name="hint_SmVal">Розрахункове навантаження (кВ * A) :</string>
+    <string name="hint_tPhiVal">Фіктивний час вимикання струму КЗ (с) :</string>
+    <string name="hint_kzPower">Потужність КЗ (МВ * A) :</string>
+    <string name="hint_uvnVal">Номінальна напруга вольтажу :</string>
+    <string name="hint_ukVal">Максимальна напруга короткого замикання :</string>
+    <string name="hint_snoVal">Номінальна потужність трансформатора :</string>
+    <string name="hint_rshVal">Активний опір статора :</string>
+    <string name="hint_xcnVal">Реактивний опір статора :</string>
+    <string name="hint_rshMinVal">Мінімальний активний опір статора :</string>
+    <string name="hint_xcMinVal">Мінімальний реактивний опір статора :</string>
+    <string name="btn_res">Розрахувати</string>
+    <string name="text_res">Результат:</string>
+    <string name="text_back">Назад</string>
+    <string name="text_first">Оберіть калькулятор:</string>
+    <string name="text_calc1">Вибрати кабелі для живлення підстанції напругою 10 кВ</string>
+    <string name="text_calc2">Визначити струми КЗ на шинах 10 кВ ГПП</string>
+    <string name="text_calc3">Визначити струми КЗ для підстанції, яка може мати три режими</string>
+</resources>
